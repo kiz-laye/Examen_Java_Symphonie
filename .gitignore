@@ -1,0 +1,4 @@
+composer.phar
+examen/vendor/
+examen/var/
+examen/.env.local
